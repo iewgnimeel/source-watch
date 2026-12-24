@@ -1,4 +1,4 @@
-name: Sync Kem Glitch Daily to GitHub Pages
+name: Sync Source Watch to GitHub Pages
 
 on:
   schedule:
